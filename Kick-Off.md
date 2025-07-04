@@ -32,3 +32,8 @@ Welcome to the AIUserExperience wiki!
 
 ## Model
 - Consider using a gateway
+
+# Ideas
+- Backend from Konstantin
+- Igor helps out Konstantin, Agent could be also a part
+- Graphg Agent with Igor & Konstantin
